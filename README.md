@@ -8,7 +8,7 @@ Sito personale di Rosario Moscato — AI Engineer, autore e speaker.
 
 | File | Contenuto |
 |------|-----------|
-| `index.html` | Homepage con bio, TEDx, metodo Lights-Out, Cronisto, Droidsembly, libri, blog e contatti |
+| `index.html` | Homepage con bio, TEDx, metodo Lights-Out, Droidsembly, Cronisto, Neo POD, libri, blog e contatti |
 | `cronisto.html` | Landing page di presentazione di Cronisto |
 | `cv_rosario.html` | Curriculum vitae |
 | `style.css` | Foglio di stile condiviso |

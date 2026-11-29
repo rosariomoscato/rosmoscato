@@ -175,6 +175,11 @@ window.portfolioTranslations = {
     ['.droidsembly .product-description', 'A virtual factory that produces real software. Coordinate coding agents, track tasks and reviews, and choose how much to automate, with you in control.'],
     ['.droidsembly .product-caption', 'The visual software factory · Your AI team'],
     ['.droidsembly .product-button', 'Discover Droidsembly ↗'],
+    ['.neopod .product-role', 'ARCADE RACING GAME'],
+    ['.neopod .product-tagline', 'Race through the Khepri colony.'],
+    ['.neopod .product-description', '3D arcade racing in an abandoned mining colony: eight cars, three lives, leaderboards. Single race, championship and time trial, right in your browser.'],
+    ['.neopod .product-caption', 'Main menu · Cenere Orbitale circuit'],
+    ['.neopod .product-button', 'Play Neo POD ↗'],
     ['.books-heading h2', 'Ideas to read.'],
     ['.books-heading p', 'Artificial intelligence, development and possible futures.'],
     ['.contact-heading h2', 'Let’s talk about your<br>next project.'],
@@ -189,7 +194,9 @@ window.portfolioTranslations = {
     ['.cronisto .product-screen', 'aria-label', 'Scopri Cronisto', 'Discover Cronisto'],
     ['.droidsembly .product-screen', 'aria-label', 'Scopri Droidsembly', 'Discover Droidsembly'],
     ['.cronisto .product-screen img', 'alt', 'Cronisto: task, piano temporale, confronto dei costi e documenti del progetto', 'Cronisto: tasks, schedule, cost comparison and project documents'],
-    ['.droidsembly .product-screen img', 'alt', 'Droidsembly: la tua squadra AI, il tuo software, la tua regia', 'Droidsembly: your AI team, your software, your direction']
+    ['.droidsembly .product-screen img', 'alt', 'Droidsembly: la tua squadra AI, il tuo software, la tua regia', 'Droidsembly: your AI team, your software, your direction'],
+    ['.neopod .product-screen', 'aria-label', 'Gioca a Neo POD', 'Play Neo POD'],
+    ['.neopod .product-screen img', 'alt', 'Neo POD: menu del gioco e vettura sulla griglia di partenza del circuito Cenere Orbitale', 'Neo POD: game menu with a car on the starting grid of the Cenere Orbitale circuit']
   ];
   const apply = lang => {
     const en = lang === 'en';
