@@ -27,6 +27,7 @@ body::before, body::after, .hero::before, .hero::after, .hero-photo::before, .he
 .product-button:hover { background:color-mix(in srgb,var(--accent-green) 7%,transparent); }
 .brand-sembly { color:var(--brand-blue); }
 .brand-pod { color:var(--brand-lime); }
+.brand-tape { color:var(--brand-orange); }
 .talk-card, .profile-grid .talk-card, .book-card { background:var(--bg-card); border-color:var(--border-light); box-shadow:var(--card-shadow); }
 .book-card::after, .book-card:hover::after { opacity:0; }
 .book-card:hover { border-color:var(--accent-green); box-shadow:var(--card-shadow); }
@@ -70,7 +71,7 @@ body::before, body::after, .hero::before, .hero::after, .hero-photo::before, .he
  --bg-primary:#f7f4ee; --bg-surface:#eeeae2; --bg-card:#fffcf7; --bg-card-hover:#f2eee6;
  --text-primary:#41433f; --text-heading:#232b30; --text-dim:#626763; --text-dimmer:#686b66;
  --accent-green:#315b70; --accent-green-deep:#254859; --accent-blue:#315b70; --accent-blue-hover:#254859;
- --border:#e1dbd0; --border-light:#d8d1c5; --on-accent:#ffffff; --brand-blue:#007cae; --brand-lime:#5a7a00; --media-bg:#202033;
+ --border:#e1dbd0; --border-light:#d8d1c5; --on-accent:#ffffff; --brand-blue:#007cae; --brand-lime:#5a7a00; --brand-orange:#a94713; --media-bg:#202033;
  --font-body:'Outfit',sans-serif; --font-display:Georgia,'Times New Roman',serif; --font-mono:'Outfit',sans-serif;
  --card-shadow:none;
 }
@@ -78,7 +79,7 @@ body::before, body::after, .hero::before, .hero::after, .hero-photo::before, .he
  --bg-primary:#1b1e21; --bg-surface:#23272b; --bg-card:#24292e; --bg-card-hover:#2c3238;
  --text-primary:#dfdfd8; --text-heading:#f4f0e7; --text-dim:#b5b7b1; --text-dimmer:#aeb2ad;
  --accent-green:#a7c1d1; --accent-green-deep:#c0d5e0; --accent-blue:#a7c1d1; --accent-blue-hover:#c0d5e0;
- --border:#343b40; --border-light:#3c4449; --on-accent:#1a2830; --brand-blue:#66c9ef; --brand-lime:#e1ff64;
+ --border:#343b40; --border-light:#3c4449; --on-accent:#1a2830; --brand-blue:#66c9ef; --brand-lime:#e1ff64; --brand-orange:#ff985b;
 }
 .hero-name, .page h1, .legal-page h1 { font-family:Georgia,'Times New Roman',serif; font-weight:400; letter-spacing:-.045em; }
 .profile-heading, .talk-info h2, .method-intro h2, .books-heading h2, .contact-heading h2, .legal-page h2 { font-family:Georgia,'Times New Roman',serif; font-weight:400; }

@@ -4,7 +4,7 @@
 
 ## Pagine
 
-- [Home](https://rosmoscato.xyz/): Rosario Moscato, talk TEDxNTUA, metodo Lights-Out, Droidsembly, Cronisto, Neo POD, libri, blog e contatti
+- [Home](https://rosmoscato.xyz/): Rosario Moscato, talk TEDxNTUA, metodo Lights-Out, Droidsembly, Cronisto, WalkTape, Neo POD, libri, blog e contatti
 - [Cronisto](https://rosmoscato.xyz/cronisto.html): Presentazione di Cronisto, project management assistito dall'AI dal brief all'esecuzione
 - [Curriculum](https://rosmoscato.xyz/cv_rosario.html): Curriculum vitae — carriera, pubblicazioni e talk
 - [Privacy e cookie](https://rosmoscato.xyz/privacy.html): Informativa su navigazione, contatti, servizi esterni e preferenza lingua
@@ -16,6 +16,7 @@
 - [La "Fabbrica al Buio" del Software](https://blog.rosmoscato.xyz/la-fabbrica-al-buio-del-software/): La metodologia Lights-Out Software Development (Start → Review → Deploy)
 - [Droidsembly](https://droidsembly.com/): Fabbrica visuale per coordinare agenti di coding che implementano software reale
 - [Cronisto](https://cronisto.com/): Project management, requisiti, piano, risorse, costi, documenti e prompt per agenti
+- [WalkTape](https://walktape.vercel.app/it): Player Android open source per Navidrome, ispirato alle cassette analogiche, con ascolto offline
 - [Neo POD](https://neopod.vercel.app/): Gioco di corse arcade 3D nel browser, ambientato in una colonia mineraria abbandonata
 
 ## Altro

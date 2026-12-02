@@ -176,6 +176,11 @@ window.portfolioTranslations = {
     ['.droidsembly .product-caption', 'The visual software factory · Your AI team'],
     ['.droidsembly .product-button', 'Discover Droidsembly ↗'],
     ['.neopod .product-role', 'ARCADE RACING GAME'],
+    ['.walktape .product-role', 'OPEN-SOURCE ANDROID PLAYER'],
+    ['.walktape .product-tagline', 'Your music. Your rules.'],
+    ['.walktape .product-description', 'An Android player for Navidrome inspired by analog cassettes. Library, playlists, offline listening and optional audio effects, without ads or tracking.'],
+    ['.walktape .product-caption', 'Player and library · Real Android screenshots'],
+    ['.walktape .product-button', 'Discover WalkTape ↗'],
     ['.neopod .product-tagline', 'Race through the Khepri colony.'],
     ['.neopod .product-description', '3D arcade racing in an abandoned mining colony: eight cars, three lives, leaderboards. Single race, championship and time trial, right in your browser.'],
     ['.neopod .product-caption', 'Main menu · Cenere Orbitale circuit'],
@@ -196,6 +201,8 @@ window.portfolioTranslations = {
     ['.cronisto .product-screen img', 'alt', 'Cronisto: task, piano temporale, confronto dei costi e documenti del progetto', 'Cronisto: tasks, schedule, cost comparison and project documents'],
     ['.droidsembly .product-screen img', 'alt', 'Droidsembly: la tua squadra AI, il tuo software, la tua regia', 'Droidsembly: your AI team, your software, your direction'],
     ['.neopod .product-screen', 'aria-label', 'Gioca a Neo POD', 'Play Neo POD'],
+    ['.walktape .product-screen', 'aria-label', 'Scopri WalkTape', 'Discover WalkTape'],
+    ['.walktape .product-screen img', 'alt', 'WalkTape: schermate del player a cassetta e della libreria musicale', 'WalkTape: cassette player and music library screenshots'],
     ['.neopod .product-screen img', 'alt', 'Neo POD: menu del gioco e vettura sulla griglia di partenza del circuito Cenere Orbitale', 'Neo POD: game menu with a car on the starting grid of the Cenere Orbitale circuit']
   ];
   const apply = lang => {
