@@ -48,7 +48,9 @@ window.portfolioTranslations = {
                 title4: "Mastering ChatGPT and Google Colab for Machine Learning",
                 desc4: "Automatizza workflow AI con ChatGPT, Google Colab e Python.",
                 title5: "Natural Language Processing Cookbook",
-                desc5: "Soluzioni pratiche passo-passo per sbloccare il potenziale dell'NLP."
+                desc5: "Soluzioni pratiche passo-passo per sbloccare il potenziale dell'NLP.",
+                title6: "La mente che abbiamo costruito",
+                desc6: "Come comprendere l'IA, i suoi limiti e le responsabilità prima di affidarle il potere di agire."
             },
             blog: {
                 label: "DAL BLOG",
@@ -121,7 +123,9 @@ window.portfolioTranslations = {
                 title4: "Mastering ChatGPT and Google Colab for Machine Learning",
                 desc4: "Automate AI workflows and fast-track your machine learning tasks with ChatGPT, Google Colab, and Python.",
                 title5: "Natural Language Processing Cookbook",
-                desc5: "Step-by-step practical solution for unlocking the power of natural language processing potential."
+                desc5: "Step-by-step practical solution for unlocking the power of natural language processing potential.",
+                title6: "La mente che abbiamo costruito",
+                desc6: "Understanding AI, its limitations and responsibilities before entrusting it with the power to act."
             },
             blog: {
                 label: "FROM THE BLOG",

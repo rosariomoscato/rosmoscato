@@ -1533,7 +1533,7 @@ body { background: #0a0a0f; }
 .books-heading { display:flex; align-items:baseline; justify-content:space-between; gap:24px; margin-bottom:24px; }
 .books-heading h2 { color:var(--text-heading); font:600 28px/1.2 var(--font-display); letter-spacing:-.035em; }
 .books-heading p { color:var(--text-dim); font-size:15px; }
-.books-grid { grid-template-columns:repeat(5,minmax(0,1fr)); gap:16px; }
+.books-grid { grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; }
 .book-card { display:flex; flex-direction:column; border-radius:10px; }
 .book-cover { aspect-ratio:auto; height:206px; padding:14px; background:#11111b; }
 .book-cover img { height:100%; width:100%; object-fit:contain; }
