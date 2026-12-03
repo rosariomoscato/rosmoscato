@@ -169,6 +169,7 @@ window.portfolioTranslations = {
     ['.method-intro p', 'A method for designing, reviewing and shipping software with cooperating AI agents. From conversation to software, with human oversight.'],
     ['.method-flow', '<span><b>01 / DESIGN</b>Start</span><i aria-hidden="true">→</i><span><b>02 / VERIFY</b>Review</span><i aria-hidden="true">→</i><span><b>03 / SHIP</b>Deploy</span>'],
     ['.method-link', 'Explore the method ↗'],
+    ['.products-heading', 'Lights-Out in action'],
     ['.cronisto .product-role', 'PROJECT MANAGEMENT'],
     ['.cronisto .product-tagline', 'Define what to build.'],
     ['.cronisto .product-description', 'From brief to approved specification: requirements, Gantt charts, tasks, human or AI resources and costs. Proposals and prompts for any intelligent agent.'],

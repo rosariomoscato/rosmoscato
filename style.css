@@ -1458,6 +1458,7 @@ ul {
 .method-flow b { display:block; color:var(--accent-green); font:10px var(--font-mono); margin-bottom:6px; }
 .method-flow i { color:var(--text-dimmer); font-style:normal; }
 .method-link { display:inline-block; margin-top:14px; font:12px var(--font-mono); color:var(--accent-green); }
+.products-heading { color:var(--text-heading); font:400 28px/1.2 var(--font-display); letter-spacing:-.035em; margin-bottom:24px; }
 .product-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; }
 .product-card { min-width:0; display:flex; flex-direction:column; overflow:hidden; border:1px solid var(--border-light); border-radius:14px; background:linear-gradient(145deg,#131c1b,#13131d 65%); }
 .product-copy { padding:28px 28px 0; }
