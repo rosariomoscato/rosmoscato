@@ -1452,6 +1452,11 @@ ul {
         transition-duration: 0.01ms !important;
     }
 
+    .mobile-menu,
+    .mobile-menu * {
+        transition: none !important;
+    }
+
     html {
         scroll-behavior: auto;
     }
