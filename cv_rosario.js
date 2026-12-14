@@ -16,7 +16,7 @@
     degrees: ['Master post-laurea — Scienza e Fede <span class="laude">M.c.L.</span>', 'Diploma in Apologetica <span class="laude">M.c.L.</span>', 'Master post-laurea — Progettazione software Internet', 'Ingegneria Elettronica (Biomedica)'],
     educationDates: ['ott 2017 – giu 2019', 'ott 2011 – giu 2012', 'mag 2000 – dic 2000', 'ott 1990 – mar 1999'],
     thesis: 'Tesi: "Impiego di sistemi di videoconferenza in applicazioni di telemedicina"',
-    languageTags: ['Italiano — Madrelingua', 'Inglese — C2'],
+    languageTags: ['Italiano — Madrelingua', 'Inglese — C1'],
     lectures: ['Modulo tecnico-informatico del corso "Metafisica dell\'Algoritmo"', 'Produzione autonoma di software', '"Neurobioetica e Intelligenza Artificiale", corso "Elementi di Neurobioetica"', 'Elaborazione del linguaggio naturale: modulo pratico', 'Introduzione all\'Intelligenza Artificiale', 'Introduzione all\'elaborazione del linguaggio naturale', 'NLP · Etica dell\'IA · Streamlit · Gradio · PyGame'],
     lectureWhere: ['Laurea magistrale in Filosofia · Ateneo Pontificio Regina Apostolorum — 2026', 'Master IA e Data Science · Università della Calabria — 2026', 'Ateneo Pontificio Regina Apostolorum — 2026', 'Master IA e Data Science · Università della Calabria — 2025', 'Master in Scienza e Fede — Ateneo Pontificio Regina Apostolorum — dal 2019<br>Corso di Perfezionamento in Neurobioetica — Ateneo Pontificio Regina Apostolorum — dal 2019', 'Università Europea di Roma · Universidad Francisco de Vitoria · Universidad Anáhuac Online — 2020', 'corsi online su Udemy'],
     availability: 'disponibile per consulenze e interventi come speaker',
@@ -34,7 +34,7 @@
     roles: ["Head of Innovation & Sustainability","Board Member","President & Chief AI Officer","AI Section Author","Coordinator — Neurobioethics & AI","CTO / CAIO","Senior Data Scientist","Senior Technical Account Manager","Owner — AI Models & POCs Studio","Vice President Overseas","South Europe Director","Mobile Devices Director","Program Manager","Project Leader — R&D Group","Software Analyst & DBA"],
     degrees: ['Postgrad. Master — Scienza e Fede <span class="laude">M.c.L.</span>', 'Diploma in Apologetica <span class="laude">M.c.L.</span>', 'Postgrad. Master — Internet Software Design', 'Ingegneria Elettronica (Biomedica)'],
     educationDates: ['Oct 2017 – Jun 2019', 'Oct 2011 – Jun 2012', 'May 2000 – Dec 2000', 'Oct 1990 – Mar 1999'],
-    languageTags: ['Italian — Native', 'English — C2'],
+    languageTags: ['Italian — Native', 'English — C1'],
     lectures: ['Modulo Tecnico-Informatico corso "Metafisica dell\'Algoritmo"', 'Autonomous Software Manufacturing', '"Neurobioetica e Intelligenza Artificiale" corso "Elementi di Neurobioetica"', 'Natural Language Processing: Modulo Pratico', 'Introduzione all\'Intelligenza Artificiale', 'Introduction to Natural Language Processing', 'NLP · AI Ethics · Streamlit · Gradio · PyGame'],
     lectureWhere: ['Laurea Magistrale in Filosofia · Ateneo Pontificio Regina Apostolorum — 2026', 'Master AI & Data Science · Università della Calabria — 2026', 'Ateneo Pontificio Regina Apostolorum — 2026', 'Master AI & Data Science · Università della Calabria — 2025', 'Master in Scienza e Fede — Ateneo Pontificio Regina Apostolorum — since 2019<br>Corso di Perfezionamento in Neurobioetica — Ateneo Pontificio Regina Apostolorum — since 2019', 'Università Europea di Roma · Universidad Francisco de Vitoria · Universidad Anáhuac Online — 2020', 'online courses on Udemy']
   };
