@@ -366,17 +366,34 @@ ul {
     display: flex;
     flex-direction: column;
     align-items: center;
-    justify-content: center;
     gap: 32px;
+    padding-block: 12px;
+    overflow-y: auto;
+    overscroll-behavior-y: contain;
+    scroll-padding-block: 12px;
     opacity: 0;
     visibility: hidden;
-    transition: opacity 0.3s ease, visibility 0.3s ease;
+    transition: opacity 0.3s ease, visibility 0s linear 0.3s;
 }
 
 .mobile-menu.open {
     opacity: 1;
     visibility: visible;
+    transition-property: opacity;
+    transition-delay: 0s;
 }
+
+.mobile-menu.open ~ .theme-control {
+    z-index: 998;
+}
+
+.mobile-menu > * {
+    flex-shrink: 0;
+}
+
+/* Center the group only when there is free space in the panel. */
+.mobile-menu > :first-child { margin-block-start: auto; }
+.mobile-menu > :last-child { margin-block-end: auto; }
 
 .mobile-nav {
     display: flex;
@@ -419,6 +436,10 @@ ul {
 .mobile-menu.open .mobile-nav a:nth-child(6) { transition-delay: 0.3s; }
 .mobile-menu.open .mobile-nav a:nth-child(7) { transition-delay: 0.35s; }
 .mobile-menu.open .mobile-nav a:nth-child(8) { transition-delay: 0.4s; }
+
+.mobile-menu.open .mobile-nav a:focus-visible {
+    transition: none;
+}
 
 .mobile-lang {
     display: flex;

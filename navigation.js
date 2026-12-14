@@ -4,35 +4,44 @@
   const menu = document.getElementById('mobile-menu');
   if (!toggle || !menu) return;
 
+  let previousOverflow;
+  let background;
   const close = () => {
-    const wasOpen = menu.classList.contains('open');
+    if (!menu.classList.contains('open')) return;
     toggle.classList.remove('active');
     toggle.setAttribute('aria-expanded', 'false');
     menu.classList.remove('open');
-    document.body.style.overflow = '';
-    document.querySelector('main')?.removeAttribute('inert');
-    document.querySelector('.site-footer')?.removeAttribute('inert');
-    if (wasOpen) toggle.focus({ preventScroll: true });
+    document.body.style.overflow = previousOverflow;
+    background.forEach(element => { element.inert = false; });
+    toggle.focus({ preventScroll: true });
+    menu.inert = true;
   };
 
+  menu.inert = true;
   toggle.setAttribute('aria-controls', 'mobile-menu');
   toggle.setAttribute('aria-expanded', 'false');
   toggle.addEventListener('click', () => {
     if (menu.classList.contains('open')) return close();
     toggle.classList.add('active');
     toggle.setAttribute('aria-expanded', 'true');
+    menu.inert = false;
     menu.classList.add('open');
+    previousOverflow = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
-    document.querySelector('main')?.setAttribute('inert', '');
-    document.querySelector('.site-footer')?.setAttribute('inert', '');
-    requestAnimationFrame(() => {
-      if (menu.classList.contains('open')) menu.querySelector('a')?.focus({ preventScroll: true });
-    });
+    background = [...document.querySelectorAll('main, .site-footer, .site-header .lang-switch, .theme-control')]
+      .filter(element => !element.inert);
+    background.forEach(element => { element.inert = true; });
+    menu.scrollTop = 0;
+    menu.querySelector('a')?.focus({ preventScroll: true });
   });
   menu.querySelectorAll('a').forEach(link => link.addEventListener('click', close));
   document.addEventListener('keydown', event => {
-    if (event.key === 'Escape') close();
-    if (event.key !== 'Tab' || !menu.classList.contains('open')) return;
+    if (!menu.classList.contains('open')) return;
+    if (event.key === 'Escape') {
+      event.preventDefault();
+      close();
+    }
+    if (event.key !== 'Tab') return;
     const controls = [toggle, ...menu.querySelectorAll('a[href], button:not([disabled])')];
     const first = controls[0];
     const last = controls[controls.length - 1];
