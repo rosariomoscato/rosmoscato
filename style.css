@@ -1499,8 +1499,8 @@ ul {
 .product-screen img { display:block; width:100%; height:100%; object-fit:contain; }
 .product-card.droidsembly .product-screen img { object-fit:contain; }
 .product-card.neopod .product-screen img { object-fit:cover; }
-/* With subgrid the three cards share their rows, so screens and buttons line up across the columns; without it the cards simply stay equal height. */
-@supports (grid-template-rows:subgrid) { .product-card { display:grid; grid-row:span 4; grid-template-rows:subgrid; row-gap:0; } }
+/* Cards in pairs share their rows to align their screens and buttons. */
+@supports (grid-template-rows:subgrid) { .product-card:not(.costellazione) { display:grid; grid-row:span 4; grid-template-rows:subgrid; row-gap:0; } }
 .product-caption { padding:10px 28px 0; font:10px/1.5 var(--font-mono); color:var(--text-dimmer); }
 .product-actions { padding:22px 28px 28px; margin-top:auto; }
 .product-button { display:inline-flex; padding:11px 15px; border:1px solid var(--accent-green); border-radius:8px; color:var(--accent-green); font:500 12px/1.5 var(--font-mono); }
@@ -1570,6 +1570,18 @@ body { background: #0a0a0f; }
 .book-link { font-size:12px; line-height:1.6; margin-top:auto; }
 .product-caption, .product-role { font-size:12px; line-height:1.6; }
 .product-caption { color:var(--text-dim); }
+.product-card.costellazione {
+    display:grid;
+    grid-column:1 / -1;
+    grid-template-columns:minmax(0,2fr) minmax(0,3fr);
+    align-items:center;
+}
+.costellazione .product-description { margin-bottom:0; }
+.costellazione .product-actions { display:flex; flex-wrap:wrap; gap:10px; }
+.costellazione .product-preview { margin:0; padding:24px 24px 24px 0; min-width:0; }
+.costellazione .product-screen { margin:0; aspect-ratio:auto; }
+.costellazione .product-screen img { height:auto; }
+.costellazione .product-caption { padding-inline:0; }
 .blog-row { margin-top:24px; }
 .blog-row .blog-chip { display:flex; width:100%; max-width:none; margin:0; padding:18px 0 0; gap:12px; background:none; border:0; border-top:1px solid var(--border-light); border-radius:0; animation:none; box-shadow:none; }
 .blog-row .blog-chip-more { margin-left:auto; flex-shrink:0; }
@@ -1594,6 +1606,8 @@ body { background: #0a0a0f; }
 @media(max-width:1000px) { .books-grid { grid-template-columns:repeat(3,minmax(0,1fr)); } .hero-photo { margin-right:0; } .profile-grid { gap:28px; } }
 @media(max-width:768px) {
  .product-grid { grid-template-columns:1fr; }
+ .product-card.costellazione { grid-template-columns:1fr; }
+ .costellazione .product-preview { padding:0 24px 24px; }
  .hero { padding:100px 0 44px; }
  .hero-content { flex-direction:column-reverse; gap:28px; }
  .photo-frame { width:150px; height:150px; }
